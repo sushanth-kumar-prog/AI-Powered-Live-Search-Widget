@@ -1,0 +1,13 @@
+{
+    "name": "ai-search-widget",
+    "version": "1.0.0",
+    "description": "Embeddable JS Widget",
+    "main": "dist/ai-search.js",
+    "scripts": {
+        "build": "node build.js",
+        "watch": "node build.js --watch"
+    },
+    "devDependencies": {
+        "esbuild": "^0.20.2"
+    }
+}
