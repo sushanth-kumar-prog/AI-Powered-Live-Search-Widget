@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Search Widget Test</title>
+    <style>
+        body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; }
+        section { margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <h1>Documentation: How to use the AI Widget</h1>
+    
+    <section>
+        <h2>Overview</h2>
+        <p>
+            The AI Search Widget allows you to embed a smart search assistant into your website. 
+            It scrapes the content of the page and uses RAG (Retrieval Augmented Generation) to answer user questions contextually.
+        </p>
+    </section>
+
+    <section>
+        <h2>Installation</h2>
+        <p>
+            Simply include the script tag at the bottom of your body. 
+            You will need an API key provided by the dashboard.
+        </p>
+        <code>&lt;script src="widget.js" data-key="YOUR_API_KEY"&gt;&lt;/script&gt;</code>
+    </section>
+
+    <section>
+        <h2>Features</h2>
+        <ul>
+            <li>Instant answers</li>
+            <li>Context-aware</li>
+            <li>Easy setup</li>
+        </ul>
+    </section>
+
+    <p>This paragraph is purposefully long to test the chunking mechanism. The widget should be able to read this text and understand that it is part of the content. We can add more filler text here to ensure that we have enough validation data for the semantic search.</p>
+
+    <!-- Load the built widget -->
+    <script src="./widget/dist/ai-search.js" data-key="test-dev-key"></script>
+</body>
+</html>

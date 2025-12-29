@@ -9,5 +9,8 @@
     },
     "devDependencies": {
         "esbuild": "^0.20.2"
+    },
+    "dependencies": {
+        "socket.io-client": "^4.8.3"
     }
 }

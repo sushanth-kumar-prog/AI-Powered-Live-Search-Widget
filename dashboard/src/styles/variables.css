@@ -1,0 +1,47 @@
+:root {
+  /* Retro Space Colors */
+  --space-black: #050510;
+  --space-dark: #0a0a1f;
+  --space-panel: #11112b;
+
+  --neon-cyan: #00f0ff;
+  --neon-pink: #ff003c;
+  --neon-green: #0aff0a;
+  --neon-yellow: #f0f000;
+
+  /* Semantic Mappings */
+  --bg-main: var(--space-black);
+  --bg-card: var(--space-panel);
+  --bg-sidebar: var(--space-dark);
+
+  --primary: var(--neon-cyan);
+  --primary-glow: rgba(0, 240, 255, 0.4);
+
+  --text-main: #e0e0ff;
+  --text-muted: #8a8ab5;
+  --text-highlight: #ffffff;
+
+  --border: #2a2a4a;
+  --border-glow: #00f0ff;
+
+  /* Fonts */
+  --font-mono: 'Courier New', Courier, monospace;
+  --font-family: var(--font-mono);
+  /* Default to mono for terminal feel */
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+
+  /* Retro Effects */
+  --radius-sm: 2px;
+  /* Angular corners */
+  --radius-md: 4px;
+
+  --shadow-glow: 0 0 10px var(--primary-glow);
+  --border-retro: 1px solid var(--primary);
+}

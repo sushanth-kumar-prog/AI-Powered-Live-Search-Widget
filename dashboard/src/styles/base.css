@@ -1,0 +1,85 @@
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    margin: 0;
+    display: flex;
+    place-items: start;
+    min-width: 320px;
+    min-height: 100vh;
+    background-color: var(--bg-main);
+    background-image:
+        radial-gradient(circle at 50% 50%, rgba(10, 10, 40, 0) 0%, rgba(5, 5, 16, 0.8) 100%),
+        linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%),
+        linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+    background-size: 100% 100%, 100% 2px, 3px 100%;
+    color: var(--text-main);
+    font-family: var(--font-family);
+    overflow-x: hidden;
+}
+
+#root {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+    background: var(--space-black);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border: 1px solid var(--primary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+}
+
+a {
+    color: var(--primary);
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: all 0.2s ease;
+}
+
+a:hover {
+    text-shadow: var(--shadow-glow);
+    color: #fff;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--text-highlight);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: var(--spacing-4);
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+    border: var(--border-retro);
+    background: rgba(0, 240, 255, 0.1);
+    color: var(--primary);
+    padding: var(--spacing-2) var(--spacing-4);
+    text-transform: uppercase;
+    transition: all 0.2s;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0);
+}
+
+button:hover {
+    background: var(--primary);
+    color: var(--space-black);
+    box-shadow: var(--shadow-glow);
+}
